@@ -1,0 +1,27 @@
+# requirements.txt
+# Modul 2B - Face Alignment
+# -------------------------------------------------
+# Instalasi:
+#   pip install -r requirements.txt
+#
+# Python yang didukung: 3.10 - 3.12 (mediapipe belum mendukung 3.13)
+#
+# Catatan dlib:
+# - Di Windows, instalasi dlib memerlukan CMake + Visual Studio Build Tools.
+#   Alternatif tercepat bila gagal: conda install -c conda-forge dlib
+# - face_alignment_dlib.py juga memerlukan file model yang diunduh terpisah:
+#   http://dlib.net/files/shape_predictor_68_face_landmarks.dat.bz2
+#   (ekstrak .bz2 tersebut, letakkan file .dat di folder yang sama)
+#
+# Catatan mediapipe:
+# - face_alignment_mediapipe.py memakai API lama `mp.solutions.face_mesh`.
+#   MediaPipe >=0.10.30 (termasuk seluruh rilis 1.x) MENGHAPUS API ini,
+#   sehingga skrip akan gagal dengan `AttributeError: module 'mediapipe'
+#   has no attribute 'solutions'`. Versi harus dikunci di bawah batas itu.
+
+opencv-python>=4.8.0,<5.0.0
+numpy>=1.24.0,<2.0.0
+dlib>=19.24.0
+mediapipe>=0.10.0,<0.10.30
+matplotlib>=3.7.0
+jupyter>=1.0.0

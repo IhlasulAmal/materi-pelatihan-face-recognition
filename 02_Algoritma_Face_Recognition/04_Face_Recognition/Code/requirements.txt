@@ -1,0 +1,16 @@
+# requirements.txt
+# Modul 2D - Face Recognition (database embedding)
+# -------------------------------------------------
+# Instalasi:
+#   pip install -r requirements.txt
+#
+# Python yang didukung: 3.10 - 3.12
+#
+# Catatan: modul sqlite3 sudah termasuk dalam pustaka standar Python,
+# jadi tidak perlu dipasang terpisah.
+
+opencv-python>=4.8.0,<5.0.0
+numpy>=1.24.0,<2.0.0
+torch>=2.0.0
+facenet-pytorch>=2.5.3
+jupyter>=1.0.0

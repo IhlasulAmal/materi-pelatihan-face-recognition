@@ -1,0 +1,30 @@
+# requirements.txt
+# Modul 3A - Library Open Source Face Recognition
+# -------------------------------------------------
+# Instalasi:
+#   pip install -r requirements.txt
+#
+# Python yang didukung: 3.10 - 3.12 (deepface menarik TensorFlow)
+#
+# Catatan:
+# - deepface akan otomatis menarik dependensi TensorFlow.
+# - insightface membutuhkan onnxruntime (gunakan onnxruntime-gpu bila
+#   tersedia GPU NVIDIA untuk performa real-time yang lebih baik).
+# - PERHATIAN (insightface): paket ini HANYA tersedia dalam bentuk source
+#   (tidak ada wheel siap pakai), sehingga pip/uv harus meng-COMPILE-nya.
+#   Prasyarat di Windows: Visual Studio Build Tools dengan komponen
+#   "Desktop development with C++". Tanpa itu instalasi akan gagal.
+#   Jalur tercepat bila gagal: conda install -c conda-forge insightface
+#   Bila hanya ingin mencoba DeepFace saja, insightface boleh dilewati.
+# - requests digunakan untuk memanggil REST API CompreFace.
+# - opencv-python sengaja dikunci pada 4.x agar konsisten dengan modul
+#   lain; OpenCV 5 menghapus API Haar Cascade yang dipakai Modul 2A.
+
+deepface==0.0.93
+tf-keras==2.16.0
+insightface==0.7.3
+onnxruntime==1.18.1
+opencv-python==4.10.0.84
+numpy==1.26.4
+requests==2.32.3
+jupyter>=1.0.0

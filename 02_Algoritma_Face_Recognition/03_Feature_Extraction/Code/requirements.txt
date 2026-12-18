@@ -1,0 +1,20 @@
+# requirements.txt
+# Modul 2C - Feature Extraction
+# -------------------------------------------------
+# Instalasi:
+#   pip install -r requirements.txt
+#
+# Python yang didukung: 3.10 - 3.12
+#
+# Catatan: facenet-pytorch akan mengunduh bobot model VGGFace2 secara
+# otomatis saat pertama kali dijalankan (butuh koneksi internet).
+
+opencv-python>=4.8.0,<5.0.0
+numpy>=1.24.0,<2.0.0
+torch>=2.0.0
+facenet-pytorch>=2.5.3
+scikit-learn>=1.3.0
+matplotlib>=3.7.0
+deepface>=0.0.79
+tf-keras==2.16.0
+jupyter>=1.0.0

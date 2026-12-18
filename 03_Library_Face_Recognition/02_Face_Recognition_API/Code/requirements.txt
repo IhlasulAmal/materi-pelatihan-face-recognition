@@ -1,0 +1,16 @@
+# requirements.txt
+# Modul 3B - Face Recognition API (Cloud)
+# -------------------------------------------------
+# Instalasi:
+#   pip install -r requirements.txt
+#
+# Python yang didukung: 3.10 - 3.12
+#
+# Catatan:
+# - boto3 digunakan untuk memanggil Amazon Rekognition.
+# - requests digunakan untuk memanggil Azure Face API (dan API cloud
+#   lain seperti Banuba/Face++ yang juga berbasis REST API).
+
+boto3==1.34.144
+requests==2.32.3
+jupyter>=1.0.0

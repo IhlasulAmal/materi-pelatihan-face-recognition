@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Face Recognition - Frontend Sederhana</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <h1>Face Recognition App</h1>
+    <p>Modul 4B &mdash; Frontend HTML + JavaScript (WebRTC getUserMedia + fetch API)</p>
+  </header>
+
+  <main class="container">
+    <!-- Panel Kamera -->
+    <section class="card">
+      <h2>1. Kamera</h2>
+      <div class="video-wrap">
+        <video id="video" autoplay playsinline></video>
+        <canvas id="canvas" style="display:none;"></canvas>
+      </div>
+      <div class="button-row">
+        <button id="btnStartCamera" class="btn btn-primary">Aktifkan Kamera</button>
+        <button id="btnCapture" class="btn btn-secondary" disabled>Ambil Foto</button>
+      </div>
+      <img id="preview" class="preview" alt="Preview hasil capture" style="display:none;" />
+    </section>
+
+    <!-- Panel Registrasi -->
+    <section class="card">
+      <h2>2. Registrasi Wajah Baru</h2>
+      <label for="regName">Nama</label>
+      <input type="text" id="regName" placeholder="Contoh: Budi Santoso" />
+      <button id="btnRegister" class="btn btn-primary" disabled>Daftarkan Wajah</button>
+      <p id="registerResult" class="result-text"></p>
+    </section>
+
+    <!-- Panel Pengenalan -->
+    <section class="card">
+      <h2>3. Kenali Wajah</h2>
+      <button id="btnRecognize" class="btn btn-accent" disabled>Kenali Wajah dari Foto</button>
+      <div id="recognizeResult" class="result-box"></div>
+    </section>
+
+    <!-- Panel Manajemen -->
+    <section class="card card-wide">
+      <h2>4. Manajemen Data Terdaftar</h2>
+      <button id="btnRefreshList" class="btn btn-secondary">Muat Ulang Daftar</button>
+      <table class="person-table">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Nama</th>
+            <th>Terdaftar Pada</th>
+            <th>Aksi</th>
+          </tr>
+        </thead>
+        <tbody id="personTableBody">
+          <tr><td colspan="4" class="muted">Belum ada data dimuat.</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <p>API Base URL: <code id="apiBaseLabel"></code> &middot; Ubah di <code>app.js</code> (variabel API_BASE_URL)</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

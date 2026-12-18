@@ -1,0 +1,7 @@
+# Dataset foto selebriti (hasil scraping web) tidak disertakan
+dataset-celebrity-small/
+.venv*/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.env

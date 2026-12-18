@@ -1,0 +1,18 @@
+# requirements.txt
+# Modul 2A - Face Detection
+# -------------------------------------------------
+# Instalasi:
+#   pip install -r requirements.txt
+#
+# Python yang didukung: 3.10 - 3.12 (tensorflow belum mendukung 3.13)
+#
+# PENTING: opencv-python WAJIB < 5.0. OpenCV 5 menghapus
+# cv2.CascadeClassifier beserta seluruh file haarcascade *.xml bawaannya,
+# sehingga face_detection_haar.py tidak dapat berjalan di OpenCV 5.
+
+opencv-python>=4.8.0,<5.0.0
+numpy>=1.24.0,<2.0.0
+mtcnn>=0.1.1
+tensorflow>=2.13.0,<2.17.0
+matplotlib>=3.7.0
+jupyter>=1.0.0
